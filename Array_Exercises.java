@@ -9,19 +9,54 @@ public class Array_Exercises {
 
        return numbers;
 }
-public static double calculate_mean( int[] numbers){
- //TODO}
-public static double calculate_std(int[] numbers){
-    //TODO
+public static void display(int[]numbers){
+    for(int i: numbers){
+    if(i%10==0)
+        System.out.println();
+    System.out.print(i+"\t");
 }
-public static int calculate_median(int[] numbers){
-    //
-    public static void main(String[] args) {
-        int[] numbers=generate(1,20,101 );
+}
+public static int range(int[] numbers){
+    int max=0;
+    int min =0;
+    for(int i=1;i<numbers.length;++i){
+        if (numbers[i]>max)
+            max=numbers[i];
+        if (numbers[i]<min)
+            min=numbers[i];
+    }
+    return max-min;
+}
+public static double mean( int[] numbers){
+  double sum=0.0;
+  for(int i:numbers)
+     sum +=i;
+  return sum/numbers.length;
+  
+ }
+public static double std(int[] numbers){
+    double m=mean(numbers);
+    double var=0.0;
+    for(int i:numbers)
+        var +=Math.pow(i-m,2);
+    return Math.sqrt(var/(numbers.length-1));    
+}
+public static int median(int[] numbers){
+    //TODO
+    return 0;
+}
+public static int mode(int[]numbers)
+{
+    return 0;
 
-      System.out.println("mean= "+calculate_mean(numbers));
-      System.out.println("stdev =  "+calculate_std(numbers)); 
-      System.out.println("meadian= "+calculate_median(numbers)); 
+}
+    public static void main(String[] args) {
+        int[] numbers=generate(1,20,100 );
+      System.out.println("range : "+range(numbers));
+      System.out.println("mean : "+mean(numbers));
+      System.out.println("stdev :  "+std(numbers)); 
+      System.out.println("meadian : "+median(numbers)); 
+      System.out.println("mode : " +mode(numbers));
     }
     
 }
