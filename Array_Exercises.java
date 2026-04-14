@@ -10,17 +10,18 @@ public class Array_Exercises {
        return numbers;
 }
 public static double calculate_mean( int[] numbers){
- 
-}
+ //TODO}
 public static double calculate_std(int[] numbers){
-//TODO
+    //TODO
 }
+public static int calculate_median(int[] numbers){
+    //
     public static void main(String[] args) {
-        int[] numbers=generate(1,20,100 );
-        double mean=calculate_mean(numbers);
-        double std=calculate_std(numbers);
-        System.out.println("mean= "+mean);
-      System.out.println("stdev =  "+std);  
+        int[] numbers=generate(1,20,101 );
+
+      System.out.println("mean= "+calculate_mean(numbers));
+      System.out.println("stdev =  "+calculate_std(numbers)); 
+      System.out.println("meadian= "+calculate_median(numbers)); 
     }
     
 }
